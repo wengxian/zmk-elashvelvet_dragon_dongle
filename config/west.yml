@@ -82,6 +82,6 @@ manifest:
       remote: gpeye
       revision: main
 
-- name: zmk-dongle-display
-      url: https://github.com/wengxian/zmk-dongle-display.git
+    - name: zmk-dongle-display
+      url: https://github.com/englmaxi/zmk-dongle-display.git
       revision: main
